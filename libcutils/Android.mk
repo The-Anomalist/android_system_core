@@ -140,6 +140,8 @@ include $(BUILD_STATIC_LIBRARY)
 
 include $(CLEAR_VARS)
 LOCAL_MODULE := libcutils
+# Legacy Marvell blob ABI: shared libcutils only.
+LOCAL_SRC_FILES := marvell_legacy_list_abi.c
 # TODO: remove liblog as whole static library, once we don't have prebuilt that requires
 # liblog symbols present in libcutils.
 LOCAL_WHOLE_STATIC_LIBRARIES := libcutils liblog
